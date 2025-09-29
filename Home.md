@@ -1,4 +1,4 @@
-# Herobrine.fr Modpack Wiki
+Herobrine.fr Modpack Wiki
 
 Bienvenue sur le wiki de développement du Modpack Herobrine.fr !
 
